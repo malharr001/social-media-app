@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>Social Media App - Home</title>
+  <style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background: #f4f6f9;
+        color: #333;
+    }
+    header {
+        background: #007bff;
+        color: white;
+        padding: 15px;
+        text-align: center;
+    }
+    nav {
+        background: #0056b3;
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        padding: 10px;
+    }
+    nav a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    nav a:hover {
+        text-decoration: underline;
+    }
+    .container {
+        text-align: center;
+        margin-top: 50px;
+    }
+    h1 {
+        font-size: 36px;
+        margin-bottom: 20px;
+    }
+    p {
+        font-size: 18px;
+        margin-bottom: 30px;
+    }
+    .btn {
+        background: #007bff;
+        color: white;
+        padding: 12px 25px;
+        border: none;
+        border-radius: 6px;
+        font-size: 16px;
+        cursor: pointer;
+        margin: 5px;
+    }
+    .btn:hover {
+        background: #0056b3;
+    }
+  </style>
+</head>
+<body>
+<header>
+  <h2>Welcome to Social Media App</h2>
+</header>
+
+<nav>
+  <a href="/">Home</a>
+  <a href="/login">Login</a>
+  <a href="/signup">Signup</a>
+  <a href="/posts">Posts</a>
+</nav>
+
+<div class="container">
+  <h1>Connect. Share. Discover.</h1>
+  <p>A simple social media app built with Spring Boot 🚀</p>
+  <button class="btn" onclick="window.location.href='/login'">Login</button>
+  <button class="btn" onclick="window.location.href='/signup'">Signup</button>
+</div>
+</body>
+</html>

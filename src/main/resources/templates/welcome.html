@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>Welcome</title>
+  <style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f4f6f9;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+    .box {
+        background: white;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+        text-align: center;
+    }
+    h2 {
+        color: #28a745;
+    }
+    a {
+        margin: 10px;
+        padding: 10px 15px;
+        border-radius: 5px;
+        text-decoration: none;
+        background: #007bff;
+        color: white;
+    }
+    a:hover {
+        background: #0056b3;
+    }
+    .logout {
+        background: #dc3545;
+    }
+    .logout:hover {
+        background: #b52a37;
+    }
+  </style>
+</head>
+<body>
+<div class="box">
+  <h2>Welcome, <span th:text="${username}"></span> 🎉</h2>
+  <p>You are now logged in!</p>
+  <a href="/posts">Go to Posts</a>
+  <a href="/logout" class="logout">Logout</a> <!-- ✅ Logout button -->
+</div>
+</body>
+</html>
